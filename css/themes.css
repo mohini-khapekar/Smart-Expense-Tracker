@@ -1,0 +1,62 @@
+body.light-mode {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body.light-mode .card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+body.light-mode .modal {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+body.light-mode .sidebar {
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .transaction-icon.food {
+  background: rgba(249, 115, 22, 0.1);
+  color: #ea580c;
+}
+
+body.light-mode .transaction-icon.rent {
+  background: rgba(139, 92, 246, 0.1);
+  color: #7c3aed;
+}
+
+body.light-mode .transaction-icon.travel {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+}
+
+body.light-mode .transaction-icon.salary {
+  background: rgba(16, 185, 129, 0.1);
+  color: #059669;
+}
+
+body.light-mode .transaction-icon.shopping {
+  background: rgba(236, 72, 153, 0.1);
+  color: #db2777;
+}
+
+body.light-mode .transaction-icon.others {
+  background: rgba(100, 116, 139, 0.1);
+  color: #475569;
+}
